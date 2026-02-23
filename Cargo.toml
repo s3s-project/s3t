@@ -1,0 +1,22 @@
+[workspace]
+members = ["cli"]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+repository = "https://github.com/s3s-project/s3t"
+license = "Apache-2.0"
+rust-version = "1.93.1"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "deny", priority = -1 }
+cargo = { level = "deny", priority = -1 }
+
+[profile.release]
+debug = "line-tables-only"
+
+[workspace.dependencies]
