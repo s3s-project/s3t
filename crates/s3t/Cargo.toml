@@ -1,0 +1,16 @@
+[package]
+name = "s3t"
+version.workspace = true
+description = "An S3 compatibility test suite — verify any S3-compatible storage service"
+keywords = ["s3", "storage", "compatibility", "testing", "object-storage"]
+categories = ["development-tools::testing"]
+readme = "README.md"
+edition.workspace = true
+repository.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
